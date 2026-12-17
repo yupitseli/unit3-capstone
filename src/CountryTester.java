@@ -7,7 +7,7 @@ public class CountryTester {
       Country fullCountry = new Country("Jewland", 670, 41, 0, "Wait, is that true?", false, 0, 1, president1);
         Country partialCountry = new Country("Gingerland", 10, 2, president2);
 
-        System.out.println(Country.NumCountries + " Countries");
+        System.out.println(Country.getNumCountries() + " Countries");
         System.out.println(defaultCountry);
         System.out.println(fullCountry);
         System.out.println(partialCountry);

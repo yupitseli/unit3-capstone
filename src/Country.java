@@ -1,5 +1,5 @@
 public class Country {
-public static int NumCountries = 0;
+private static int NumCountries = 0;
 
 private String countryName;
 private int numCitizens;
@@ -62,7 +62,13 @@ public static void main(String[] args){
       public void setCountryName(String name){
       this.countryName = name;
       }
-     
+      public int getNumCitizens(){
+         return numCitizens;
+      }
+       
+      public void setNumCitizens(int citizens){
+      this.numCitizens = citizens;      
+     }
       public int getNumTouristAttractions(){
          return numTouristAttractions;
       }
