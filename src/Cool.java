@@ -10,6 +10,12 @@ public class Cool {
      this.yearsInOffice = years;
      this.hasAura = aura;
      }
+     public Cool(){
+     presName = "Mr.Krokower";
+     partnersName = "Milo Okun";
+     yearsInOffice = 8;
+     hasAura = true;
+     }
      public Cool (String name){
      this.presName = name;
      }

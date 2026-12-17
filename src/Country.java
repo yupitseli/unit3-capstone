@@ -69,6 +69,7 @@ public static void main(String[] args){
       public void setNumCitizens(int citizens){
       this.numCitizens = citizens;      
      }
+     
       public int getNumTouristAttractions(){
          return numTouristAttractions;
       }
