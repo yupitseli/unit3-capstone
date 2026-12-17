@@ -10,8 +10,8 @@ public class Cool {
      this.yearsInOffice = years;
      this.hasAura = aura;
      }
-     public Star (String name){
-     this.starName = name;
+     public Cool (String name){
+     this.presName = name;
      }
      
      public String getpresName(){
@@ -19,5 +19,7 @@ public class Cool {
      }
      public String toString() {
      return "President: " + presName;
+}
+public static void main(String[] args){
 }
     }
